@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Noto Sans Arabic", system-ui, sans-serif;
+  --font-sans: "DM Sans", "Noto Sans Arabic", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-urdu: "Noto Sans Arabic", "DM Sans", sans-serif;
+
+  --color-emerald-brand: #0B3D2E;
+  --color-emerald-dark: #072A1F;
+  --color-emerald-light: #135944;
+  --color-gold-brand: #C9A227;
+  --color-gold-light: #E2C04D;
+  --color-gold-soft: #FBF6E6;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-urdu {
+    font-family: var(--font-urdu);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle Islamic geometric motif overlay for hero balance card */
+.islamic-lattice {
+  background-image: radial-gradient(circle at 25% 25%, rgba(201, 162, 39, 0.14) 1px, transparent 1px),
+    radial-gradient(circle at 75% 75%, rgba(201, 162, 39, 0.1) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+.animate-shake {
+  animation: shake 0.35s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-shake {
+    animation: none;
+  }
+}
+
+/* Safe area padding for bottom mobile tab bar */
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}

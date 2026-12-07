@@ -1,0 +1,6 @@
+{
+  "name": "AlQamar Cash - القمر کیش",
+  "description": "Modern Islamic digital wallet for Pakistan — instant transfers, bill payments, mobile recharge, and financial management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
